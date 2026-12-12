@@ -1,3 +1,5 @@
+"""Entry: splitting one huge function just gives the pieces meetings to hold."""
+
 import os
 
 ENTRY = "refactor: split the 2,000-line function into twelve smaller ones; they now hold meetings."
